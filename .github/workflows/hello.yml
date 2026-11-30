@@ -9,6 +9,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Say hello
-        run: echo "Hello from $GITHUB_REPOSITORY on $RUNNER_OS"
+        run: echoLoud "Hello from $GITHUB_REPOSITORY on $RUNNER_OS"
       - name: List files
         run: ls -la
